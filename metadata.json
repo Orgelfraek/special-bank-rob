@@ -1,0 +1,6 @@
+{
+  "name": "Banküberfall & Casino",
+  "description": "Ein realistisches, rundenbasiertes Heist-Spiel mit Fluchtphase, fahrbare Untersätze, Tierskins, Casino-Automat und Multiplayer-Modus.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
